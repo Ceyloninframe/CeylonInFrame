@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10261f">
-  <meta name="description" content="Discover Sri Lanka with Ceylon in Frame: original photography, drone films and stories of UNESCO heritage, wildlife, culture, food, highlands and beaches.">
-  <meta name="keywords" content="Sri Lanka, Ceylon in Frame, photography, travel, Sri Lankan landscapes, cinematic, drone footage, Sri Lanka tourism">
+  <meta name="theme-color" content="#0f2d28">
+  <meta name="description" content="Browse the Ceylon in Frame 2027 calendar: twelve photographs of Sri Lanka, with every public holiday and full moon Poya day. Free PDF download.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ceylon in Frame | See Sri Lanka Differently">
-  <meta property="og:description" content="A visual love letter to Sri Lanka, told through photographs, films and stories.">
+  <meta property="og:title" content="Ceylon in Frame 2027 calendar: a year of quiet wonder">
+  <meta property="og:description" content="Twelve photographs of Sri Lanka, with every 2027 public holiday and Poya day.">
+  <!-- After deploying, add og:image with the full URL of a photo, e.g. https://your-site/images/calendar/05.webp -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -23,235 +23,163 @@
   ]
 }
   </script>
-  <!-- Set og:image to the full URL of one of your original pictures after deploying. -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-  <title>Ceylon in Frame — The Island, Through Our Lens</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+  <title>Ceylon in Frame 2027 calendar | Sri Lankan holidays and Poya days</title>
   <style>
-    :root { --ink:#193128; --deep:#10261f; --deep2:#17372b; --cream:#f5f2e9; --paper:#fcfaf4; --muted:#6e7970; --gold:#cba66c; --line:#dedfd4; --serif:'Playfair Display',Georgia,serif; --sans:'DM Sans',sans-serif; --radius:12px; }
-    *,*::before,*::after { box-sizing:border-box; }
-    html {scroll-behavior:smooth; scroll-padding-top:84px;}
-    body { margin:0; background:var(--paper); color:var(--ink); font:400 15px/1.65 var(--sans); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
-    body.modal-open {overflow:hidden;}
-    ::selection{ background:#bdd7bb; color:#0a291f; }
-    a {color:inherit;text-decoration:none;} button{font:inherit;} img{display:block;max-width:100%;}
-    button:focus-visible,a:focus-visible{outline:3px solid #e6be78;outline-offset:4px;}
-    .container{width:min(1210px,calc(100% - 72px));margin-inline:auto;}
-    .eyebrow{display:flex;align-items:center;gap:12px;color:#96794f;font:700 10px/1.5 'Manrope',sans-serif;text-transform:uppercase;letter-spacing:3px;}
-    .eyebrow::before{content:"";width:26px;height:1px;background:currentColor;flex:0 0 26px;}
-    h1,h2,h3,p{margin-top:0;} h1,h2,h3{font-weight:400;}
-    h2{font-family:var(--serif);font-size:clamp(35px,4.2vw,58px);line-height:1.15;letter-spacing:-1.6px;}
-    h2 em,h1 em{font-weight:400;color:var(--gold);}
-    .muted{color:var(--muted);}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:15px;min-height:51px;padding:12px 23px;border:1px solid transparent;border-radius:3px;background:var(--gold);color:#19271d;cursor:pointer;font:700 11px/1 'Manrope',sans-serif;text-transform:uppercase;letter-spacing:1.35px;transition:transform .25s,background .25s,border .25s;white-space:nowrap;}
-    .btn:hover{transform:translateY(-2px);background:#dfbb83;} .btn svg{width:16px;height:16px;}
-    .btn-outline{background:transparent;border-color:rgba(255,255,255,.45);color:#fff;}.btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.12);}
-    .btn-dark{background:var(--deep);color:#fff;}.btn-dark:hover{background:#315744;}
-    .link-arrow{display:inline-flex;gap:18px;align-items:center;font:700 11px 'Manrope',sans-serif;text-transform:uppercase;letter-spacing:1.5px;border-bottom:1px solid currentColor;padding-bottom:8px;transition:gap .2s;}.link-arrow:hover{gap:25px;}
-    .site-header{height:86px;position:absolute;inset:0 0 auto;z-index:30;color:#fff;border-bottom:1px solid rgba(255,255,255,.2);}
-    .header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:36px;}
-    .brand{display:inline-flex;gap:12px;align-items:center;flex-shrink:0;}
-    .brand-symbol{width:44px;height:44px;border:1px solid rgba(237,226,202,.85);border-radius:50%;display:grid;place-items:center;position:relative;font-family:var(--serif);font-size:28px;line-height:1;color:#e9d7b5;}
-    .brand-symbol::after{content:"";position:absolute;bottom:5px;right:-4px;background:var(--gold);width:7px;height:7px;border-radius:50%;}
-    .brand-text{font:700 15px/1.1 'Manrope',sans-serif;letter-spacing:2.8px;} .brand-text small{display:block;font:500 8px/1.1 'Manrope',sans-serif;letter-spacing:3.4px;margin-top:6px;opacity:.7;}
-    .main-nav{display:flex;align-items:center;gap:34px;margin-left:auto;}
-    .main-nav a{font:600 11px 'Manrope',sans-serif;letter-spacing:.6px;opacity:.83;transition:opacity .2s;}
-    .main-nav a:hover{opacity:1;} .nav-cta{padding:12px 18px;border:1px solid rgba(255,255,255,.45);border-radius:2px;font:700 10px 'Manrope',sans-serif;letter-spacing:1.2px;text-transform:uppercase;white-space:nowrap;}
-    .nav-cta:hover{background:#fff;color:var(--deep);}
-    .mobile-menu{display:none;cursor:pointer;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:3px;padding:8px 11px;}
-    .mobile-menu svg{width:23px;height:23px;display:block;}
-    .hero{position:relative;min-height:760px;height:min(860px,100svh);background:#254c3a;color:#fff;display:flex;align-items:center;overflow:hidden;}
-    .hero-image{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(8,24,22,.76) 2%,rgba(11,33,28,.46) 45%,rgba(6,32,27,.1) 95%),linear-gradient(0deg,rgba(9,24,20,.54),rgba(9,24,20,0) 45%),url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=2200&q=85');background-position:center,center,center 49%;background-size:cover;transform:scale(1.035);animation:heroMove 17s ease-out both;}
-    @keyframes heroMove{to{transform:scale(1)}}
-    .hero-content{position:relative;padding-top:126px;padding-bottom:120px;z-index:1;}
-    .hero .eyebrow{color:#e4cd9b;margin-bottom:30px;}
-    .hero h1{font-family:var(--serif);font-size:clamp(59px,7.15vw,106px);line-height:1.08;letter-spacing:-3.8px;max-width:850px;margin-bottom:24px;}
-    .hero h1 em{font-style:italic;color:#f0c889;}
-    .hero p{font-size:15px;color:#e3e9df;line-height:1.85;max-width:460px;margin-bottom:37px;}
-    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;}
-    .hero-foot{position:absolute;bottom:38px;left:0;right:0;z-index:2;display:flex;align-items:center;justify-content:space-between;color:#e4e6dd;font:600 10px 'Manrope',sans-serif;text-transform:uppercase;letter-spacing:2px;}
-    .hero-foot a{display:flex;align-items:center;gap:12px;}.hero-foot .vertical{display:inline-block;width:1px;height:30px;background:rgba(255,255,255,.7);}
-    .preview-note{display:flex;gap:10px;justify-content:center;align-items:center;background:#f0e7d5;color:#6e5d3e;font:600 11px 'Manrope',sans-serif;letter-spacing:.15px;padding:11px 24px;text-align:center;}
-    .preview-note svg{width:15px;height:15px;flex-shrink:0;}
-    .intro{padding:108px 0 98px;background:var(--paper);}
-    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center;}
-    .intro .eyebrow{margin-bottom:24px;}.intro h2{max-width:560px;margin-bottom:0;}
-    .intro-right{border-left:1px solid #d8dcd1;padding-left:57px;}
-    .intro-right p{max-width:490px;color:#52645a;font-size:15px;line-height:1.95;margin-bottom:21px;}
-    .small-label{font:700 10px 'Manrope',sans-serif;letter-spacing:2px;text-transform:uppercase;color:#8d7f67;}
-    .explore{background:var(--cream);padding:95px 0 118px;}
-    .section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:38px;}
-    .section-head .eyebrow{margin-bottom:18px;}.section-head h2{margin:0;}
-    .section-head p{max-width:420px;margin:0;color:#6f776e;}
-    .dest-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;}
-    .dest-card{position:relative;min-height:425px;overflow:hidden;background:#436b5c;color:#fff;border-radius:4px;isolation:isolate;}
-    .dest-card img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;transition:transform .7s;}
-    .dest-card:hover img{transform:scale(1.07);}
-    .dest-card::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(0deg,rgba(6,22,21,.88),rgba(12,29,21,.03) 70%);}
-    .dest-caption{position:absolute;bottom:24px;left:24px;right:20px;z-index:1;}
-    .dest-caption small{display:block;margin-bottom:9px;color:#e6c792;text-transform:uppercase;letter-spacing:2px;font:700 9px 'Manrope',sans-serif;}
-    .dest-caption h3{font:400 27px var(--serif);margin:0 0 9px;}.dest-caption p{font-size:12px;line-height:1.5;color:#e1e5da;margin-bottom:0;}
-    .marquee{background:var(--deep);color:#f7eee0;overflow:hidden;padding:23px 0;border-top:1px solid #2e4e3d;border-bottom:1px solid #2e4e3d;}
-    .marquee-text{white-space:nowrap;text-align:center;font:600 clamp(11px,1.35vw,14px) 'Manrope',sans-serif;letter-spacing:5.5px;text-transform:uppercase;}
-    .marquee-text span{color:#be9d68;padding:0 27px;}
-    .gallery-section{padding:115px 0 122px;}
-    .gallery-filters{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin-bottom:30px;}
-    .filter{border:1px solid #e0e3d9;background:transparent;border-radius:100px;padding:10px 19px;color:#5e6d61;cursor:pointer;font:700 10px 'Manrope',sans-serif;letter-spacing:.9px;transition:.2s;}
-    .filter:hover,.filter[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:#fff;}
-    .gallery-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-flow:dense;gap:16px;}
-    .gallery-card{grid-column:span 4;aspect-ratio:4/3;position:relative;border:0;padding:0;cursor:pointer;overflow:hidden;border-radius:4px;background:#294d3f;text-align:left;color:#fff;}
-    .gallery-card.wide{grid-column:span 6;aspect-ratio:16/10;}
-    .gallery-card img{width:100%;height:100%;object-fit:cover;transition:transform .55s,filter .35s;}
-    .gallery-card:hover img{transform:scale(1.055);filter:brightness(.8);}
-    .gallery-card::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(0deg,rgba(7,24,20,.78),transparent);pointer-events:none;}
-    .gallery-card .caption{position:absolute;z-index:1;bottom:20px;left:22px;right:18px;display:flex;align-items:end;justify-content:space-between;gap:16px;}
-    .gallery-card .caption strong{display:block;font:400 22px/1.2 var(--serif);}.gallery-card .caption small{display:block;margin-bottom:7px;color:#f0d19f;text-transform:uppercase;letter-spacing:1.7px;font:700 9px 'Manrope',sans-serif;}
-    .gallery-card .corner{width:30px;height:30px;flex:0 0 30px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:grid;place-items:center;font-size:17px;}
-    .gallery-card[hidden]{display:none !important;}
-    .gallery-after{text-align:center;color:#819086;margin:24px 0 0;font-size:12px;}
-    .story-section{background:#e8ebe1;padding:112px 0;}
-    .story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;}
-    .story-card{padding-bottom:8px;}.story-visual{height:246px;overflow:hidden;border-radius:4px;background:#59705d;margin-bottom:24px;}
-    .story-visual img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}.story-card:hover .story-visual img{transform:scale(1.05);}
-    .story-kicker{font:700 10px 'Manrope',sans-serif;letter-spacing:1.7px;color:#987e4d;text-transform:uppercase;margin-bottom:13px;}
-    .story-card h3{font:400 27px/1.28 var(--serif);margin:0 0 13px;}
-    .story-card p{font-size:13px;line-height:1.85;color:#617169;max-width:360px;}
-    .story-action{display:inline-flex;background:none;border:none;border-bottom:1px solid #39483f;padding:0 0 7px;gap:16px;align-items:center;cursor:pointer;color:#1a372a;font:700 10px 'Manrope',sans-serif;letter-spacing:1.2px;text-transform:uppercase;}
-    .film-section{background:var(--deep);padding:115px 0 115px;color:#f7f5eb;}
-    .film-section .eyebrow{color:#d5b57f;}.film-section h2{margin-bottom:12px;}
-    .film-section .section-head p{color:#aabeb1;}
-    .film-showcase{display:grid;grid-template-columns:1.45fr 1fr;gap:20px;align-items:stretch;}
-    .film-hero{min-height:430px;border-radius:5px;position:relative;overflow:hidden;background:#466d52;}
-    .film-hero img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;filter:brightness(.62);}
-    .film-detail{position:absolute;bottom:35px;left:36px;right:36px;z-index:1;}
-    .film-detail .small-label{color:#ecc88d;}.film-detail h3{font:400 43px var(--serif);margin:10px 0 12px;}
-    .film-detail p{font-size:13px;color:#e0e6db;max-width:440px;margin-bottom:0;}
-    .film-sidebar{display:flex;flex-direction:column;justify-content:center;padding:44px;border:1px solid #42604e;border-radius:4px;background:#17362b;}
-    .film-sidebar .film-icon{width:62px;height:62px;display:grid;place-items:center;border:1px solid #c6aa7a;border-radius:50%;color:#dfc38f;font-size:23px;margin-bottom:27px;}
-    .film-sidebar h3{font:400 31px/1.27 var(--serif);margin-bottom:15px;}
-    .film-sidebar p{font-size:13px;color:#b6c7ba;line-height:1.9;}
-    .film-sidebar .link-arrow{margin-top:10px;align-self:flex-start;color:#edd0a4;}
-    .calendar-section{padding:115px 0;background:var(--paper);}
-    .calendar-grid{display:grid;grid-template-columns:1fr 1.07fr;gap:80px;align-items:center;}
-    .calendar-preview-link{grid-column:2;justify-self:start;margin-top:-62px;color:#48634d;font:700 11px Manrope,sans-serif;letter-spacing:.8px;border-bottom:1px solid #9eac9f;padding-bottom:5px;}
-    .calendar-copy .eyebrow{margin-bottom:25px;}.calendar-copy h2{margin-bottom:27px;}
-    .calendar-copy p{max-width:475px;font-size:14px;line-height:1.95;color:#67756c;margin-bottom:29px;}
-    .calendar-small{display:flex;align-items:center;gap:10px;color:#a18a68;font-size:12px;margin-top:18px;}
-    .calendar-art{min-height:0;aspect-ratio:16/9;border-radius:4px;overflow:hidden;position:relative;background:#213e32;box-shadow:0 24px 55px rgba(33,50,35,.18);}
-    .calendar-art .art-photo{height:300px;background-image:linear-gradient(180deg,rgba(16,33,26,.08),rgba(16,33,26,.25)),url('https://images.unsplash.com/photo-1574611122955-5baa61496637?auto=format&fit=crop&w=1100&q=80');background-size:cover;background-position:center;}
-    .calendar-art .art-head{position:absolute;top:24px;left:29px;right:29px;display:flex;justify-content:space-between;align-items:center;color:#fff;text-shadow:0 2px 10px #223;}
-    .calendar-art .art-head span{font:700 12px 'Manrope',sans-serif;letter-spacing:2px;}.calendar-art .art-head b{font:400 37px var(--serif);}
-    .calendar-paper{background:#fffaf0;padding:25px 33px 27px;min-height:186px;}
-    .calendar-month{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;}
-    .calendar-month strong{font:400 24px var(--serif);color:#1c3527;}.calendar-month span{font:600 9px 'Manrope',sans-serif;letter-spacing:2px;color:#aa9475;text-transform:uppercase;}
-    .mini-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px 5px;text-align:center;font:600 10px 'Manrope',sans-serif;color:#667367;}
-    .mini-cal .dow{color:#a5a89a;font-weight:700;}.mini-cal .highlight{color:#bd8b46;background:#f3e8d1;border-radius:50%;width:20px;height:20px;display:grid;place-items:center;margin:-3px auto;}
-    .about{padding:120px 0;background:#e9e7dc;}
-    .about-inner{display:grid;grid-template-columns:.85fr 1.15fr;gap:110px;align-items:center;}
-    .about-photo{position:relative;min-height:482px;background:#4d6656;border-radius:4px;overflow:hidden;}
-    .about-photo img{position:absolute;width:100%;height:100%;object-fit:cover;}
-    .about-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,27,22,.3),transparent 60%);}
-    .about-photo span{position:absolute;z-index:1;bottom:25px;left:27px;color:white;font:italic 20px var(--serif);}
-    .about-copy .eyebrow{margin-bottom:20px;}.about-copy h2{margin-bottom:25px;}.about-copy p{font-size:15px;line-height:1.95;color:#627067;max-width:500px;}
-    .quote{font:italic 28px/1.5 var(--serif);color:#435b49;padding-left:20px;border-left:3px solid #c8a774;margin:28px 0;}
-    .closing{background:#16362a;color:#fff;text-align:center;padding:85px 0 88px;}
-    .closing .eyebrow{color:#d1ba8c;justify-content:center;}.closing .eyebrow::after{content:"";width:26px;height:1px;background:currentColor;}
-    .closing h2{font-size:clamp(36px,5vw,61px);margin:20px auto;max-width:690px;}.closing p{color:#bacbc0;margin:0 auto 29px;max-width:600px;}
-    footer{background:#0d251b;color:#f4f1e8;padding:42px 0 24px;}
-    .footer-top{display:flex;align-items:start;justify-content:space-between;gap:40px;padding-bottom:35px;}
-    .footer-top .brand-text{font-size:14px;}.footer-desc{max-width:300px;color:#9daf9f;font-size:12px;line-height:1.8;margin-top:20px;}
-    .footer-nav{display:flex;flex-wrap:wrap;gap:17px 28px;font-size:12px;color:#cdd9cd;}
-    .closing-socials{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:20px;}
-    .closing-socials a{border:1px solid rgba(255,255,255,.34);color:#e3e9df;padding:8px 15px;border-radius:3px;font-size:12px;transition:background .2s,border-color .2s;}
-    .closing-socials a:hover{background:#315744;border-color:#e3e9df;}
-    .footer-social{display:flex;gap:11px;margin-top:20px;flex-wrap:wrap;}
-    .footer-social a{border:1px solid #496253;padding:8px 13px;border-radius:2px;font-size:11px;color:#d3c9b8;}.footer-social a:hover{background:#375c45;}
-    .footer-bottom{border-top:1px solid #2b4535;padding-top:21px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#859e8b;font-size:11px;}
-    .footer-bottom a{color:#cbb48b;}
-    .lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,22,17,.96);display:none;align-items:center;justify-content:center;padding:70px 25px 30px;}
-    .lightbox.is-open{display:flex;}.lightbox-inner{width:min(1150px,100%);display:flex;flex-direction:column;align-items:center;gap:18px;}
-    .lightbox img{max-height:72vh;max-width:100%;object-fit:contain;border-radius:3px;}
-    .lightbox-meta{width:100%;display:flex;justify-content:space-between;gap:20px;color:#fff;align-items:center;}
-    .lightbox-meta strong{font:400 25px var(--serif);}.lightbox-meta span{color:#bec9bb;font-size:12px;}
-    .lightbox-close{position:absolute;top:24px;right:34px;background:none;border:1px solid #6e8475;color:white;border-radius:50%;height:39px;width:39px;cursor:pointer;font-size:26px;line-height:35px;}
-    .lightbox-prev,.lightbox-next{position:absolute;top:47%;background:rgba(13,41,28,.7);color:#fff;border:1px solid #6e8475;width:44px;height:44px;border-radius:50%;font-size:25px;cursor:pointer;}
-    .lightbox-prev{left:20px;}.lightbox-next{right:20px;}
-    .dialog{border:0;padding:0;width:min(640px,calc(100% - 38px));max-height:85vh;overflow-y:auto;background:#faf7ee;color:var(--ink);border-radius:5px;box-shadow:0 20px 80px rgba(0,0,0,.3);}
-    .dialog::backdrop{background:rgba(6,24,16,.7);backdrop-filter:blur(5px);}
-    .dialog-body{padding:38px 43px 43px;}.dialog h3{font:400 37px/1.2 var(--serif);margin:15px 0 18px;}.dialog p{font:400 14px/1.9 var(--sans);color:#5a695e;}
-    .dialog-top{display:flex;justify-content:space-between;gap:20px;align-items:center;}.dialog-close{background:transparent;border:1px solid #ccd0c4;border-radius:50%;width:36px;height:36px;font-size:24px;cursor:pointer;}
-    .toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,30px);z-index:150;background:#173c2b;color:#fff;padding:14px 23px;border-radius:3px;box-shadow:0 10px 30px #0004;max-width:calc(100% - 35px);font-size:12px;opacity:0;pointer-events:none;transition:.3s;}
-    .toast.on{opacity:1;transform:translate(-50%,0);}
+    /* --panel is set per month from MONTHS; it is the panel colour of that page in the printed calendar. */
+    :root{--panel:#0f2d28;--cream:#f5efdf;--soft:#c8d0c4;--gold:#e4bc79;--sunday:#efa38c;--line:rgba(245,239,223,.16);--serif:'Playfair Display',Georgia,serif;--sans:'Jost','Century Gothic',sans-serif;}
+    *,*::before,*::after{box-sizing:border-box;}
+    html{scroll-behavior:smooth;scroll-padding-top:20px;}
+    body{margin:0;background:var(--panel);color:var(--cream);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;transition:background-color .5s;}
+    body.modal-open{overflow:hidden;}
+    a{color:inherit;}button{font:inherit;color:inherit;}img{display:block;max-width:100%;height:auto;}
+    h1,h2,h3,p,ul,figure{margin:0;padding:0;}ul{list-style:none;}
+    h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;}
+    h2{font-size:clamp(30px,3.4vw,42px);}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+    .container{width:min(1360px,100% - 64px);margin-inline:auto;}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+    .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:4px;background:var(--gold);color:#19271d;font-weight:600;text-decoration:none;}
+    .btn:hover{background:#f0cf96;}
+    .text-link{text-underline-offset:5px;text-decoration-color:var(--gold);}
+    .text-link:hover{color:var(--gold);}
 
-    /* Sri Lanka editorial / introduction */
-    .island-story{padding:108px 0 118px;background:#eaf0e8;}
-    .island-story .eyebrow{margin-bottom:20px;}
-    .island-heading{display:grid;grid-template-columns:1.05fr .95fr;gap:85px;align-items:end;margin-bottom:36px;}
-    .island-heading h2{margin:0;max-width:640px;}
-    .island-heading p{margin:0 0 6px;color:#536b5d;line-height:1.95;max-width:495px;font-size:15px;}
-    .island-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #cbd5c9;border-bottom:1px solid #cbd5c9;margin:0 0 46px;}
-    .island-fact{padding:26px 19px 26px 24px;border-left:1px solid #cbd5c9;}
-    .island-fact:first-child{border-left:0;padding-left:0;}
-    .island-fact strong{display:block;font:400 clamp(23px,2.5vw,32px)/1.2 var(--serif);color:#193c2e;margin-bottom:10px;}
-    .island-fact span{display:block;max-width:240px;font-size:11px;color:#617768;line-height:1.65;}
-    .island-feature{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:stretch;}
-    .island-feature-photo{min-height:540px;position:relative;overflow:hidden;border-radius:5px;background:#375c49;}
-    .island-feature-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
-    .island-feature-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 53%,rgba(7,28,19,.76));}
-    .island-feature-photo .photo-credit{position:absolute;bottom:25px;left:27px;right:20px;color:#f1f1e9;z-index:1;letter-spacing:1.3px;text-transform:uppercase;font:600 10px 'Manrope',sans-serif;}
-    .island-feature-photo .photo-credit strong{display:block;font:italic 34px/1.2 var(--serif);text-transform:none;letter-spacing:0;margin-bottom:5px;}
-    .island-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 26px;align-content:center;}
-    .island-detail{border-bottom:1px solid #d0dacd;padding:6px 0 25px;}
-    .island-detail .detail-number{font:700 10px 'Manrope',sans-serif;color:#a17f46;letter-spacing:1.5px;display:block;margin-bottom:15px;}
-    .island-detail h3{font:400 26px/1.25 var(--serif);margin:0 0 11px;}
-    .island-detail p{font-size:13px;line-height:1.85;color:#5d7062;margin:0;}
-    .island-source{display:flex;align-items:center;flex-wrap:wrap;gap:7px 17px;margin-top:22px;font-size:11px;color:#738477;}
-    .island-source a{color:#345947;text-decoration:underline;text-decoration-color:#aebcab;text-underline-offset:4px;}
-    /* Brand-only social links: label accessible to screen readers and on hover. */
-    .footer-social,.closing-socials{display:flex;align-items:center;gap:11px;flex-wrap:wrap;}
-    .closing-socials{justify-content:center;margin-top:25px;}
-    .social-icon{display:inline-grid;place-items:center;width:49px;height:49px;padding:0!important;border:1px solid rgba(244,237,213,.38)!important;background:transparent;border-radius:50%!important;color:#f3eddf!important;transition:transform .2s,background .2s,border-color .2s!important;}
-    .social-icon svg{display:block;width:23px;height:23px;}
-    .social-icon:hover{transform:translateY(-3px);background:#294f3a!important;border-color:#f1cf92!important;}
-    .social-icon:focus-visible{outline:2px solid #e5be77;outline-offset:4px;}
-    .closing-socials .social-icon{width:57px;height:57px;}
-    .closing-socials .social-icon svg{width:26px;height:26px;}
-    .footer-social .social-icon{width:42px;height:42px;}
-    .footer-social .social-icon svg{width:21px;height:21px;}
-    @media(max-width:900px){.island-heading{gap:35px;}.island-feature{grid-template-columns:1fr;gap:30px;}.island-feature-photo{min-height:390px;}}
-    @media(max-width:780px){.island-story{padding:75px 0 86px;}.island-heading{grid-template-columns:1fr;gap:18px;}.island-facts{grid-template-columns:repeat(2,minmax(0,1fr));}.island-fact:nth-child(3){border-left:0;padding-left:0;border-top:1px solid #cbd5c9;}.island-fact:nth-child(4){border-top:1px solid #cbd5c9;}.island-feature-photo{min-height:350px;}}
-    @media(max-width:460px){.island-detail-grid{grid-template-columns:1fr;gap:16px;}.island-detail{padding-bottom:20px;}.island-fact{padding:21px 10px;}.island-fact strong{font-size:24px;}.island-feature-photo{min-height:305px;}.island-feature-photo .photo-credit strong{font-size:28px;}.island-heading h2{font-size:37px;}}
-    @media(max-width:1100px){.main-nav{gap:19px;}.dest-grid{grid-template-columns:repeat(2,1fr);}.dest-card{min-height:410px;}.intro-grid{gap:52px;}.calendar-grid{gap:44px;}.about-inner{gap:65px;}}
-    @media(max-width:780px){
-      .container{width:min(100% - 38px,620px);} .site-header{height:75px;}.brand-symbol{width:38px;height:38px;font-size:25px;}.brand-text{font-size:12px;letter-spacing:1.9px;}.brand-text small{font-size:7px;letter-spacing:2.2px;}
-      .mobile-menu{display:block;}.main-nav{display:none;position:absolute;top:75px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#10291f;padding:14px 25px 25px;box-shadow:0 18px 20px #0003;}.main-nav.open{display:flex;}.main-nav a{padding:13px 0;font-size:13px;border-bottom:1px solid #33513f;}.nav-cta{display:none;}
-      .hero{min-height:710px;height:88svh;}.hero-image{background-position:center,center,57% center;}.hero-content{padding-top:95px;padding-bottom:125px;}.hero h1{font-size:clamp(50px,11vw,79px);letter-spacing:-2.6px;}.hero p{font-size:14px;max-width:370px;}.hero-foot{bottom:23px;}.hero-foot span:last-child{display:none;}
-      .intro,.explore,.gallery-section,.story-section,.film-section,.calendar-section,.about{padding:77px 0;}
-      h2{font-size:clamp(35px,8.3vw,49px);letter-spacing:-1px;}.intro-grid,.calendar-grid,.about-inner{grid-template-columns:1fr;gap:28px;}.calendar-preview-link{grid-column:1;margin-top:-10px;}.intro-right{border-left:0;border-top:1px solid #d8dcd1;padding:25px 0 0;}.section-head{display:block;}.section-head p{margin-top:17px;}.dest-grid{gap:13px;}.dest-card{min-height:320px;}.dest-caption{left:20px;bottom:20px;}.dest-caption h3{font-size:23px;}
-      .gallery-grid{grid-template-columns:repeat(2,1fr);gap:11px;}.gallery-card,.gallery-card.wide{grid-column:span 1;aspect-ratio:4/4.3;}.gallery-card .caption{left:13px;bottom:13px;right:9px;}.gallery-card .caption strong{font-size:18px;}.gallery-card .corner{display:none;}
-      .story-grid{grid-template-columns:1fr;gap:41px;}.story-visual{height:270px;}.film-showcase{grid-template-columns:1fr;}.film-hero{min-height:370px;}.film-sidebar{padding:32px;}.calendar-art{max-width:560px;}.about-photo{min-height:400px;}.about-copy{padding-top:15px;}
-      .footer-top{flex-direction:column;}.footer-bottom{align-items:flex-start;flex-direction:column;gap:9px;}.marquee-text{letter-spacing:2px;}
+    .site-header .container{display:flex;align-items:center;justify-content:space-between;min-height:72px;position:relative;z-index:5;}
+    .brand{display:inline-flex;gap:12px;align-items:center;text-decoration:none;font-weight:600;font-size:18px;}
+    .brand-symbol{width:40px;height:40px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font:400 25px/1 var(--serif);color:var(--gold);}
+    .main-nav{display:flex;gap:32px;}
+    .main-nav a{text-decoration:none;padding:10px 0;}
+    .main-nav a:hover{color:var(--gold);}
+    .mobile-menu{display:none;width:46px;height:46px;padding:10px;cursor:pointer;border:1px solid var(--line);border-radius:4px;background:none;}
+    .mobile-menu svg{display:block;}
+
+    .calendar{display:flex;flex-direction:column;gap:22px;padding:10px 0 72px;}
+    .calendar-intro{display:flex;align-items:baseline;justify-content:space-between;gap:8px 32px;flex-wrap:wrap;}
+    .calendar-intro h1{font-size:clamp(32px,3.4vw,46px);}
+    .calendar-intro p{color:var(--soft);}
+    .viewer{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(360px,1fr);gap:44px;}
+    .month-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:4px;background:rgba(0,0,0,.25);touch-action:pan-y;view-transition-name:month-photo;}
+    .month-photo figcaption{margin-top:12px;color:var(--soft);}
+    .month-photo em{font:italic 400 19px var(--serif);color:var(--gold);margin-right:8px;}
+    .month-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;}
+    .month-head h2{font-size:clamp(44px,4.4vw,60px);line-height:1;outline:0;}
+    .month-step{display:flex;gap:8px;}
+    .month-step button{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;background:none;cursor:pointer;display:grid;place-items:center;}
+    .month-step button:hover{border-color:var(--gold);color:var(--gold);}
+    .month-step svg{width:20px;height:20px;}
+    .days{width:100%;table-layout:fixed;border-collapse:collapse;text-align:center;}
+    .days th{font-weight:500;font-size:15px;color:var(--soft);padding:7px 0;background:rgba(245,239,223,.07);}
+    .days td{height:41px;padding:0;font-weight:600;font-size:18px;}
+    .days th:first-child,.days td:first-child{color:var(--sunday);}
+    .day{display:inline-grid;place-items:center;width:35px;height:35px;border-radius:50%;}
+    .holiday .day{background:var(--gold);color:#19271d;}
+    .today .day{outline:2px solid var(--cream);outline-offset:2px;}
+    .month-holidays{margin-top:12px;min-height:112px;}
+    .month-holidays li{display:flex;align-items:baseline;gap:14px;line-height:28px;}
+    .month-holidays b{font:400 21px/1 var(--serif);color:var(--gold);width:26px;}
+    .strip{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;}
+    .strip a{text-decoration:none;text-align:center;font-size:15px;color:var(--soft);}
+    .strip img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:3px;opacity:.6;margin-bottom:5px;transition:opacity .2s;}
+    .strip a:hover img,.strip [aria-current] img{opacity:1;}
+    .strip [aria-current]{color:var(--gold);font-weight:600;}
+    .strip [aria-current] img{outline:2px solid var(--gold);outline-offset:2px;}
+
+    .section{border-top:1px solid var(--line);padding:72px 0;}
+    .section-head{margin-bottom:34px;}
+    .section-head p{color:var(--soft);margin-top:10px;max-width:62ch;}
+    .year{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px;}
+    .year h3{font-size:23px;margin-bottom:8px;}
+    .year a{display:grid;grid-template-columns:26px 38px 1fr;gap:4px;align-items:baseline;padding:6px 0;text-decoration:none;line-height:1.35;}
+    .year a:hover{color:var(--gold);}
+    .year b{font-weight:600;}
+    .year .weekday{color:var(--soft);font-size:15px;}
+    .poya .name::after{content:"";display:inline-block;width:9px;height:9px;margin-left:8px;border-radius:50%;background:var(--gold);}
+    .year .next{display:block;color:var(--gold);font-size:15px;font-weight:600;}
+    .moon-key{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--gold);}
+    .source{margin-top:36px;color:var(--soft);font-size:15px;max-width:80ch;}
+    .download{display:flex;align-items:center;justify-content:space-between;gap:24px 48px;flex-wrap:wrap;}
+    .download div{display:flex;align-items:center;gap:16px 28px;flex-wrap:wrap;}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+    .gallery-card{border:0;padding:0;background:none;text-align:left;cursor:zoom-in;}
+    .gallery-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;margin-bottom:10px;}
+    .gallery-card:hover{color:var(--gold);}
+    .films{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(300px,1fr);gap:44px;align-items:center;}
+    .films img{width:100%;border-radius:4px;}
+    .films p{margin:14px 0 26px;color:var(--soft);}
+    .about{display:grid;grid-template-columns:1fr 1.68fr;gap:24px 44px;}
+    .about p+p{margin-top:16px;}.about p{max-width:66ch;}
+    footer{border-top:1px solid var(--line);padding:30px 0;color:var(--soft);}
+    footer .container{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;}
+    .footer-social{display:flex;align-items:center;gap:11px;flex-wrap:wrap;}
+    .social-icon{display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--line);border-radius:50%;color:var(--cream);}
+    .social-icon svg{width:22px;height:22px;}
+    .social-icon:hover{border-color:var(--gold);color:var(--gold);}
+
+    .lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,22,17,.96);display:none;align-items:center;justify-content:center;padding:76px 25px 30px;}
+    .lightbox.is-open{display:flex;}
+    .lightbox-inner{width:min(1150px,100%);display:flex;flex-direction:column;align-items:center;gap:18px;}
+    .lightbox img{max-height:74vh;object-fit:contain;border-radius:3px;}
+    .lightbox strong{font:400 25px var(--serif);}
+    .lightbox button{position:absolute;width:46px;height:46px;border-radius:50%;border:1px solid #6e8475;background:rgba(13,41,28,.8);font-size:25px;line-height:1;cursor:pointer;}
+    .lightbox-close{top:18px;right:24px;}.lightbox-prev{left:20px;top:47%;}.lightbox-next{right:20px;top:47%;}
+
+    /* Only the photo cross-fades, so the rest of the page stays clickable mid-transition. */
+    :root{view-transition-name:none;}
+    ::view-transition{pointer-events:none;}
+
+    @media(max-width:960px){
+      .viewer{order:1;}
+      .strip{display:flex;overflow-x:auto;gap:12px;margin-inline:-20px;padding:4px 20px 8px;scrollbar-width:none;}
+      .strip a{flex:0 0 84px;}
+      .viewer,.films,.about{grid-template-columns:minmax(0,1fr);gap:24px;}
+      .month-holidays{min-height:0;}
+      .year{grid-template-columns:repeat(2,minmax(0,1fr));}
     }
-    @media(max-width:460px){.hero h1{font-size:50px;}.hero-actions{align-items:stretch;}.hero-actions .btn{width:100%;}.hero-foot{font-size:9px;}.dest-grid{grid-template-columns:1fr;}.dest-card{min-height:330px;}.gallery-grid{grid-template-columns:1fr 1fr;}.gallery-card,.gallery-card.wide{aspect-ratio:3/4;}.gallery-card .caption strong{font-size:16px;}.gallery-card .caption small{font-size:8px;}.film-detail{left:22px;right:20px;bottom:23px;}.film-detail h3{font-size:33px;}.calendar-art{min-height:auto;}.calendar-art .art-photo{height:240px;}.calendar-paper{padding:20px 23px;}.lightbox-prev,.lightbox-next{top:auto;bottom:25px;}.lightbox img{max-height:59vh;}.lightbox-meta{padding-bottom:55px;}.dialog-body{padding:27px 26px;}}
+    @media(max-width:700px){
+      .container{width:calc(100% - 40px);}
+      .mobile-menu{display:block;}
+      .main-nav{display:none;position:absolute;top:72px;left:-20px;right:-20px;flex-direction:column;gap:0;background:#0b211d;padding:6px 20px 18px;box-shadow:0 18px 20px #0004;}
+      .main-nav.open{display:flex;}
+      .main-nav a{padding:13px 0;border-bottom:1px solid var(--line);}
+      .calendar{padding-top:4px;gap:18px;}
+      .section{padding:54px 0;}
+      .gallery-grid{grid-template-columns:minmax(0,1fr);gap:26px;}
+      .lightbox-prev,.lightbox-next{top:auto;bottom:25px;}
+    }
+    @media(max-width:520px){.year{grid-template-columns:minmax(0,1fr);gap:26px;}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important;}}
   </style>
 </head>
 <body>
-  <!-- Official Ceylon in Frame social channels. Add a contact email if desired. -->
+  <!-- Official Ceylon in Frame channels. Add a contact email if desired. -->
   <script>
     const SITE_CONFIG = {
-      youtube: 'https://www.youtube.com/@CeylonInFrameLK',       // e.g. https://www.youtube.com/@YourChannel
-      instagram: 'https://www.instagram.com/ceyloninframe',     // e.g. https://www.instagram.com/yourpage
-      facebook: 'https://www.facebook.com/CeylonInFrameLK',      // e.g. https://www.facebook.com/yourpage
-      tiktok: 'https://www.tiktok.com/@ceyloninframelk',        // e.g. https://www.tiktok.com/@yourpage
-      email: '',         // e.g. contact@yourdomain.com
-      calendarPDF: 'assets/Ceylon_in_Frame_2027_Calendar.pdf'   // Your finished Sri Lanka 2027 calendar
+      youtube: 'https://www.youtube.com/@CeylonInFrameLK',
+      instagram: 'https://www.instagram.com/ceyloninframe',
+      facebook: 'https://www.facebook.com/CeylonInFrameLK',
+      tiktok: 'https://www.tiktok.com/@ceyloninframelk',
+      email: ''          // e.g. contact@yourdomain.com
     };
+    // Transcribed from the 2027 calendar PDF. Holidays are [day, name, isPoya].
+    // Photos are images/calendar/01.webp to 12.webp. Run `node check-calendar.mjs` after editing.
+    const MONTHS = [
+      {name:'January', panel:'#0f2d28', theme:'First light', caption:'Sunrise from Adam’s Peak (Sri Pada), above a sea of clouds.', alt:'Stars fading above a thin orange sunrise over dark, cloud-filled hills', holidays:[[15,'Tamil Thai Pongal Day'],[22,'Duruthu Full Moon Poya Day',true]]},
+      {name:'February', panel:'#132d2a', theme:'Quiet encounters', caption:'A heron stands reflected in the quiet wetlands.', alt:'A heron with a long orange bill standing in green wetland', holidays:[[4,'Independence Day'],[20,'Navam Full Moon Poya Day',true]]},
+      {name:'March', panel:'#11342d', theme:'Water & woodland', caption:'Nuwarawewa Tank sluice gate, Anuradhapura.', alt:'Aerial view of a red-earth road curving between dense trees and the edge of a reservoir', holidays:[[6,'Maha Shivarathri Day'],[10,'Eid-ul-Fitr (Ramazan Festival)'],[22,'Medin Full Moon Poya Day',true],[26,'Good Friday']]},
+      {name:'April', panel:'#153328', theme:'A tapestry of green', caption:'Morning mist drifts across a tapestry of paddy fields.', alt:'Aerial view of bright green paddy fields under thin mist, with a small inset photo of the palm avenue at Peradeniya Botanical Gardens', holidays:[[13,'Day prior to Sinhala & Tamil New Year'],[14,'Sinhala & Tamil New Year Day'],[20,'Bak Full Moon Poya Day',true]]},
+      {name:'May', panel:'#212f2b', theme:'Sacred reflections', caption:'Ruwanwelisaya rises above the lake in the morning light.', alt:'The white dome and spire of Ruwanwelisaya above a still lake at a pink dawn', holidays:[[1,'May Day'],[17,'Eid-ul-Alha (Hadji Festival)'],[19,'Vesak Full Moon Poya Day',true],[20,'Day following Vesak Poya']]},
+      {name:'June', panel:'#183438', theme:'Sacred heritage', caption:'Abhayagiriya Stupa, Anuradhapura, beneath a star-filled sky.', alt:'The golden-lit brick dome of Abhayagiriya Stupa under the Milky Way', holidays:[[18,'Poson Full Moon Poya Day',true]]},
+      {name:'July', panel:'#133631', theme:'Life by the water', caption:'A fisherman on the still morning waters.', alt:'A fisherman on a small float beside a huge, gnarled tree at the edge of a lake', holidays:[[18,'Esala Full Moon Poya Day',true]]},
+      {name:'August', panel:'#11332d', theme:'The waterway', caption:'A silver waterway threads through the green.', alt:'Aerial view of white water running through a channel between trees into a calm green lake', holidays:[[15,'Milad-un-Nabi (Holy Prophet’s Birthday)'],[16,'Nikini Full Moon Poya Day',true]]},
+      {name:'September', panel:'#162a38', theme:'Celestial wonder', caption:'The Blood Moon of 7–8 September 2025, seen from Sri Lanka.', alt:'A deep orange full moon during a total lunar eclipse against a black sky', holidays:[[15,'Binara Full Moon Poya Day',true]]},
+      {name:'October', panel:'#283136', theme:'Wild beauty', caption:'A peacock rests among the intricate branches.', alt:'A peacock perched among dark twisting branches against a pale sky', holidays:[[15,'Vap Full Moon Poya Day',true],[28,'Deepawali Festival Day']]},
+      {name:'November', panel:'#1f3631', theme:'Above the valley', caption:'Clouds drift above emerald mountains and a distant reservoir.', alt:'Blue haze and low cloud over mountains and a distant reservoir, with a small inset photo of a train on the Nine Arch Bridge, Ella', holidays:[[13,'Il Full Moon Poya Day',true]]},
+      {name:'December', panel:'#332b2f', theme:'Moonlit stillness', caption:'A luminous moon framed by silhouetted leaves.', alt:'A pale full moon behind the black silhouettes of long leaves', holidays:[[13,'Unduvap Full Moon Poya Day',true],[25,'Christmas Day']]}
+    ];
   </script>
-  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol></svg>
-
   <!-- Self-contained social media icons: no external icon library needed. -->
   <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
     <symbol id="brand-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.8 4.7 12 4.7 12 4.7s-5.8 0-7.6.5a2.8 2.8 0 0 0-2 2C2 9 2 12 2 12s0 3 .4 4.8a2.8 2.8 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.8 2.8 0 0 0 2-2C22 15 22 12 22 12s0-3-.4-4.8ZM10 15.4V8.6l5.8 3.4-5.8 3.4Z"/></symbol>
@@ -260,200 +188,213 @@
     <symbol id="brand-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.7 2h-3.4v13.2a3.3 3.3 0 1 1-3.3-3.3c.4 0 .7.1 1.1.2V8.6a7 7 0 0 0-1.1-.1 6.7 6.7 0 1 0 6.7 6.7V8.5c1.4 1.1 3.2 1.7 5.2 1.7V6.8A5.3 5.3 0 0 1 16.7 2Z"/></symbol>
   </svg>
   <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Ceylon in Frame home">
-        <span class="brand-symbol" aria-hidden="true">C</span>
-        <span class="brand-text">CEYLON<span style="font-weight:400"> IN FRAME</span><small>THE ISLAND, THROUGH OUR LENS</small></span>
-      </a>
-      <nav class="main-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#explore">Explore Sri Lanka</a><a href="#gallery">Gallery</a><a href="#stories">Stories</a><a href="#films">Films</a><a href="#calendar">2027 Calendar</a><a href="#about">About</a>
+    <div class="container">
+      <a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">C</span>Ceylon in Frame</a>
+      <nav class="main-nav" id="site-nav" aria-label="Main">
+        <a href="#calendar">Calendar</a><a href="#holidays">Holidays</a><a href="#gallery">Gallery</a><a href="#films">Films</a><a href="#about">About</a>
       </nav>
-      <a class="nav-cta" href="#gallery">View collection ↗</a>
-      <button class="mobile-menu" id="mobile-menu" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" fill="none" d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <button class="mobile-menu" id="mobile-menu" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.8" fill="none" d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     </div>
   </header>
   <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-image" role="img" aria-label="A scenic railway landscape in Sri Lanka"></div>
-      <div class="container hero-content">
-        <span class="eyebrow">ආයුබෝවන් · Welcome to Sri Lanka</span>
-        <h1 id="hero-title">An island of<br><em>a thousand</em><br>stories.</h1>
-        <p>From mist-covered mountains to timeless temples and sunlit shores. Discover the extraordinary beauty of Sri Lanka, one frame at a time.</p>
-        <div class="hero-actions">
-          <a href="#discover" class="btn">Discover the island <svg><use href="#i-arrow"/></svg></a>
-          <a href="#gallery" class="btn btn-outline">Explore the gallery <svg><use href="#i-arrow"/></svg></a>
+    <section class="container calendar" id="calendar">
+      <div class="calendar-intro">
+        <h1>A year of quiet wonder</h1>
+        <p>The 2027 photo calendar, with Sri Lankan public holidays</p>
+      </div>
+      <noscript><p>The calendar viewer needs JavaScript. You can still <a href="assets/Ceylon_in_Frame_2027_Calendar_light.pdf">open the calendar as a PDF</a>.</p></noscript>
+      <div class="viewer" id="viewer">
+        <figure class="month-photo">
+          <img id="month-image" width="1786" height="1004" alt="">
+          <figcaption><em id="month-theme"></em><span id="month-caption"></span></figcaption>
+        </figure>
+        <div>
+          <div class="month-head">
+            <h2 id="month-name" tabindex="-1" aria-live="polite"></h2>
+            <div class="month-step">
+              <button type="button" id="month-prev" aria-label="Previous month"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m15 5-7 7 7 7"/></svg></button>
+              <button type="button" id="month-next" aria-label="Next month"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <table class="days" aria-labelledby="month-name">
+            <thead><tr><th scope="col">Sun</th><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Sat</th></tr></thead>
+            <tbody id="month-days"></tbody>
+          </table>
+          <ul class="month-holidays" id="month-holidays" aria-label="Holidays this month"></ul>
         </div>
       </div>
-      <div class="container hero-foot"><a href="#intro"><span class="vertical"></span> Scroll to explore</a><span>6.9271° N &nbsp; · &nbsp; 79.8612° E &nbsp; / &nbsp; SRI LANKA</span></div>
+      <nav class="strip" id="strip" aria-label="Months of 2027"></nav>
     </section>
-    <!-- <div class="preview-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M12 10v6M12 7v1"/></svg> Website preview: some original Ceylon in Frame photos are included; other images are temporary examples.</div> -->
-    <section class="intro" id="intro">
-      <div class="container intro-grid">
-        <div><div class="eyebrow">A little island. Infinite wonder.</div><h2>Every corner holds <em>something worth remembering.</em></h2></div>
-        <div class="intro-right"><p>Some places are best experienced slowly. The sound of rain in the hills. The first sunlight across an ancient stupa. The sea turning gold at the end of the day.</p><p><strong>Ceylon in Frame</strong> celebrates the landscapes, culture, wildlife and everyday magic that make Sri Lanka unforgettable.</p><span class="small-label">Explore · Appreciate · Protect</span></div>
+
+    <section class="section" id="holidays">
+      <div class="container">
+        <div class="section-head">
+          <h2>Public holidays and Poya days</h2>
+          <p>Select a holiday to open its month. <span class="moon-key" aria-hidden="true"></span> marks a full moon Poya day.</p>
+        </div>
+        <div class="year" id="year-holidays"></div>
+        <p class="source">Dates from Sri Lanka Gazette Extraordinary No. 2493/05 of 16 June 2026, checked on 29 December 2026. They are subject to official amendments. All Saturdays and Sundays are bank holidays. Official source: <a class="text-link" href="https://documents.gov.lk" target="_blank" rel="noopener noreferrer">documents.gov.lk</a>.</p>
       </div>
     </section>
 
-    <section class="island-story" id="discover" aria-labelledby="discover-heading">
+    <section class="section" id="download">
+      <div class="container download">
+        <h2>Keep a copy of the calendar</h2>
+        <div>
+          <a class="btn" href="assets/Ceylon_in_Frame_2027_Calendar_light.pdf" download>Download the PDF (7 MB)</a>
+          <a class="text-link" href="assets/Ceylon_in_Frame_2027_Calendar.pdf" download>Print-quality PDF (54 MB)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
       <div class="container">
-        <div class="island-heading">
-          <div>
-            <div class="eyebrow">Get to know the island</div>
-            <h2 id="discover-heading">Sri Lanka — <em>so much more than a destination.</em></h2>
-          </div>
-          <p>Set in the Indian Ocean, just south of India, Sri Lanka brings together ancient kingdoms, vibrant living cultures, tropical forests, tea-covered hills and sun-warmed coastlines. For travellers and storytellers alike, its greatest beauty is in the details.</p>
-        </div>
-        <div class="island-facts" aria-label="Sri Lanka at a glance">
-          <div class="island-fact"><strong>Indian Ocean</strong><span>An island nation just off the southern tip of India</span></div>
-          <div class="island-fact"><strong>8 UNESCO sites</strong><span>Six cultural and two natural World Heritage properties</span></div>
-          <div class="island-fact"><strong>සිංහල · தமிழ்</strong><span>Sinhala and Tamil are official languages</span></div>
-          <div class="island-fact"><strong>Sea to summit</strong><span>Beaches, rainforests, plains and misty central highlands</span></div>
-        </div>
-        <div class="island-feature">
-          <div class="island-feature-photo">
-            <img loading="lazy" src="images/ancient-skyline.webp" alt="Ancient Sri Lankan stupa surrounded by lush forest, photographed by Ceylon in Frame">
-            <div class="photo-credit"><strong>Beauty shaped by centuries.</strong> An original Ceylon in Frame photograph</div>
-          </div>
-          <div class="island-detail-grid">
-            <article class="island-detail"><span class="detail-number">01 / CULTURE</span><h3>Stories still alive</h3><p>Discover Anuradhapura's sacred stupas, Sigiriya's rock fortress, Kandy's traditions and Galle's historic streets. Heritage here is part of everyday life, not just a chapter in a book.</p></article>
-            <article class="island-detail"><span class="detail-number">02 / NATURE</span><h3>A world of wildlife</h3><p>Spot elephants on the plains, birds in forest canopies and marine life offshore. From Sinharaja to the central highlands, the island rewards curious, respectful explorers.</p></article>
-            <article class="island-detail"><span class="detail-number">03 / FOOD & PEOPLE</span><h3>Flavours of the island</h3><p>Share fragrant rice and curry, crisp hoppers, kottu roti, fresh tropical fruit and a cup of Ceylon tea. Different communities and regions bring their own traditions to the table.</p></article>
-            <article class="island-detail"><span class="detail-number">04 / JOURNEYS</span><h3>Every season, a new view</h3><p>Travel from the coast to cool tea country, across ancient cities and quiet rural roads. Rainfall and beach conditions vary by region and season, so plan with local advice.</p></article>
-          </div>
-        </div>
-        <div class="island-source"><span>Discover more:</span><a href="https://www.srilanka.travel/what-to-do" target="_blank" rel="noopener noreferrer">Official Sri Lanka Tourism</a><a href="https://whc.unesco.org/en/statesparties/lk" target="_blank" rel="noopener noreferrer">Sri Lanka's UNESCO sites</a></div>
-      </div>
-    </section>
-    <section class="explore" id="explore">
-      <div class="container">
-        <div class="section-head"><div><div class="eyebrow">A world within one island</div><h2>Explore <em>Sri Lanka</em></h2></div><p>Ancient cities, emerald highlands and oceans that seem to go on forever. Where will your journey begin?</p></div>
-        <div class="dest-grid">
-          <article class="dest-card"><img loading="lazy" src="https://images.unsplash.com/photo-1612862862126-865765df2ded?auto=format&fit=crop&w=750&q=85" alt="Sigiriya rock fortress in Sri Lanka"><div class="dest-caption"><small>01 / Heritage</small><h3>Ancient Wonders</h3><p>Sigiriya, sacred cities and stories carved in stone.</p></div></article>
-          <article class="dest-card"><img loading="lazy" src="https://images.unsplash.com/photo-1574611122955-5baa61496637?auto=format&fit=crop&w=750&q=85" alt="Nine Arch Bridge in the green highlands of Ella"><div class="dest-caption"><small>02 / Highlands</small><h3>Misty Mountains</h3><p>Scenic railways, tea country and highland mornings.</p></div></article>
-          <article class="dest-card"><img loading="lazy" src="https://images.unsplash.com/photo-1668912321650-9c5452a1d960?auto=format&fit=crop&w=750&q=85" alt="Coastal landscape of Sri Lanka"><div class="dest-caption"><small>03 / Coastline</small><h3>Golden Shores</h3><p>Palms, endless blue and warm Indian Ocean sunsets.</p></div></article>
-          <article class="dest-card"><img loading="lazy" src="https://images.unsplash.com/photo-1552055570-5c41ef975579?auto=format&fit=crop&w=750&q=85" alt="Wildlife of Sri Lanka"><div class="dest-caption"><small>04 / Nature</small><h3>Wild Encounters</h3><p>Forests, extraordinary birds and roaming elephants.</p></div></article>
+        <div class="section-head"><h2>The island from above</h2><p>Three of our aerial photographs. Open one to see it larger.</p></div>
+        <div class="gallery-grid">
+          <button type="button" class="gallery-card"><img loading="lazy" src="images/aerial-reservoir.webp" width="1448" height="1086" alt="Aerial view of a reservoir beside green fields and a red-earth road"><span>Where the land meets water</span></button>
+          <button type="button" class="gallery-card"><img loading="lazy" src="images/ancient-skyline.webp" width="1448" height="1086" alt="Aerial view of an ancient brick stupa rising above forest"><span>Ancient skyline</span></button>
+          <button type="button" class="gallery-card"><img loading="lazy" src="images/green-waterway.webp" width="1448" height="1086" alt="Aerial view of a green waterway and footbridge"><span>The waterway from above</span></button>
         </div>
       </div>
     </section>
-    <div class="marquee"><div class="marquee-text">THE BEAUTY OF SRI LANKA <span>✳</span> CULTURE <span>✳</span> NATURE <span>✳</span> PEOPLE <span>✳</span> STORIES</div></div>
-    <section class="gallery-section" id="gallery">
-      <div class="container">
-        <div class="section-head"><div><div class="eyebrow">Moments that stay with you</div><h2>The visual <em>journal</em></h2></div><p>An evolving collection of places, light and moments from around the island. Select a category or open an image to take a closer look.</p></div>
-        <div class="gallery-filters" role="group" aria-label="Filter gallery">
-          <button class="filter" data-filter="all" aria-pressed="true">All frames</button><button class="filter" data-filter="landscapes" aria-pressed="false">Landscapes</button><button class="filter" data-filter="heritage" aria-pressed="false">Heritage</button><button class="filter" data-filter="coast" aria-pressed="false">Coastline</button><button class="filter" data-filter="wildlife" aria-pressed="false">Wildlife</button>
-        </div>
-        <div class="gallery-grid" id="gallery-grid">
-          <button class="gallery-card wide" data-category="landscapes" data-title="Where the land meets water" data-place="Sri Lanka" data-image="images/aerial-reservoir.webp"><img loading="lazy" src="images/aerial-reservoir.webp" alt="Aerial view of a reservoir and green fields photographed for Ceylon in Frame"><span class="caption"><span><small>Green shores · Sri Lanka</small><strong>Where the land meets water</strong></span><span class="corner">↗</span></span></button>
-          <button class="gallery-card wide" data-category="heritage" data-title="Ancient skyline" data-place="Sri Lanka" data-image="images/ancient-skyline.webp"><img loading="lazy" src="images/ancient-skyline.webp" alt="Aerial view of historic Sri Lankan stupa surrounded by greenery photographed for Ceylon in Frame"><span class="caption"><span><small>Heritage · Sri Lanka</small><strong>Ancient skyline</strong></span><span class="corner">↗</span></span></button>
-          <button class="gallery-card" data-category="coast" data-title="Where land meets ocean" data-place="Southern coast, Sri Lanka" data-image="https://images.unsplash.com/photo-1668912321650-9c5452a1d960?auto=format&fit=crop&w=1500&q=88"><img loading="lazy" src="https://images.unsplash.com/photo-1668912321650-9c5452a1d960?auto=format&fit=crop&w=780&q=85" alt="Sri Lankan coastline from above"><span class="caption"><span><small>Coastline</small><strong>Where land meets ocean</strong></span><span class="corner">↗</span></span></button>
-          <button class="gallery-card" data-category="heritage" data-title="Sacred silence" data-place="Anuradhapura, Sri Lanka" data-image="https://images.unsplash.com/photo-1712746547176-3a4812c63da8?auto=format&fit=crop&w=1500&q=88"><img loading="lazy" src="https://images.unsplash.com/photo-1712746547176-3a4812c63da8?auto=format&fit=crop&w=780&q=85" alt="Anuradhapura heritage in Sri Lanka"><span class="caption"><span><small>Heritage</small><strong>Sacred silence</strong></span><span class="corner">↗</span></span></button>
-          <button class="gallery-card" data-category="landscapes" data-title="The waterway from above" data-place="Sri Lanka" data-image="images/green-waterway.webp"><img loading="lazy" src="images/green-waterway.webp" alt="Aerial view of a green waterway and footbridge photographed for Ceylon in Frame"><span class="caption"><span><small>Landscapes · Sri Lanka</small><strong>The waterway from above</strong></span><span class="corner">↗</span></span></button>
-          <button class="gallery-card" data-category="wildlife" data-title="The wild side" data-place="Udawalawe, Sri Lanka" data-image="https://images.unsplash.com/photo-1552055570-5c41ef975579?auto=format&fit=crop&w=1500&q=88"><img loading="lazy" src="https://images.unsplash.com/photo-1552055570-5c41ef975579?auto=format&fit=crop&w=780&q=85" alt="Wildlife in Sri Lanka"><span class="caption"><span><small>Wildlife</small><strong>The wild side</strong></span><span class="corner">↗</span></span></button>
-          <button class="gallery-card" data-category="heritage" data-title="Old streets, ocean air" data-place="Galle, Sri Lanka" data-image="https://images.unsplash.com/photo-1579989197111-928f586796a3?auto=format&fit=crop&w=1500&q=88"><img loading="lazy" src="https://images.unsplash.com/photo-1579989197111-928f586796a3?auto=format&fit=crop&w=780&q=85" alt="Galle Fort heritage"><span class="caption"><span><small>Heritage</small><strong>Old streets, ocean air</strong></span><span class="corner">↗</span></span></button>
-          <button class="gallery-card" data-category="landscapes" data-title="Into the clouds" data-place="Horton Plains, Sri Lanka" data-image="https://images.unsplash.com/photo-1585171328560-947fbd92d6f0?auto=format&fit=crop&w=1500&q=88"><img loading="lazy" src="https://images.unsplash.com/photo-1585171328560-947fbd92d6f0?auto=format&fit=crop&w=780&q=85" alt="Misty mountain landscape"><span class="caption"><span><small>Landscapes</small><strong>Into the clouds</strong></span><span class="corner">↗</span></span></button>
-          <button class="gallery-card" data-category="coast" data-title="The ocean's edge" data-place="Mirissa, Sri Lanka" data-image="https://images.unsplash.com/photo-1668912321650-9c5452a1d960?auto=format&fit=crop&w=1500&q=88"><img loading="lazy" src="https://images.unsplash.com/photo-1668912321650-9c5452a1d960?auto=format&fit=crop&w=780&q=85" alt="A coastal scene"><span class="caption"><span><small>Coastline</small><strong>The ocean's edge</strong></span><span class="corner">↗</span></span></button>
-        </div>
-        <!-- <p class="gallery-after">A selection of Ceylon in Frame originals, alongside temporary Unsplash demo photography.</p> -->
-      </div>
-    </section>
-    <section class="story-section" id="stories">
-      <div class="container">
-        <div class="section-head"><div><div class="eyebrow">Beyond the photographs</div><h2>Stories from <em>the island</em></h2></div><p>Beautiful images draw us in. The stories behind the places make us stay.</p></div>
-        <div class="story-grid">
-          <article class="story-card"><div class="story-visual"><img loading="lazy" src="https://images.unsplash.com/photo-1574611122955-5baa61496637?auto=format&fit=crop&w=880&q=80" alt="Railway bridge at Ella"></div><div class="story-kicker">Highlands · 3 min read</div><h3>In the hills, time moves differently</h3><p>Follow the winding railway past misty valleys and emerald hills, where the journey is as memorable as the destination.</p><button class="story-action" data-story="0">Read the story <span>↗</span></button></article>
-          <article class="story-card"><div class="story-visual"><img loading="lazy" src="https://images.unsplash.com/photo-1712746547176-3a4812c63da8?auto=format&fit=crop&w=880&q=80" alt="Ancient heritage of Anuradhapura"></div><div class="story-kicker">Heritage · 3 min read</div><h3>Where centuries live side by side</h3><p>Across Sri Lanka's ancient cities, majestic ruins and living traditions make history feel beautifully close.</p><button class="story-action" data-story="1">Read the story <span>↗</span></button></article>
-          <article class="story-card"><div class="story-visual"><img loading="lazy" src="https://images.unsplash.com/photo-1668912321650-9c5452a1d960?auto=format&fit=crop&w=880&q=80" alt="Southern coastline at sunset"></div><div class="story-kicker">Coastline · 2 min read</div><h3>The softer side of the southern coast</h3><p>Morning tides, fishing boats and a horizon that never grows old. A slower way to discover the island's edge.</p><button class="story-action" data-story="2">Read the story <span>↗</span></button></article>
+
+    <section class="section" id="films">
+      <div class="container films">
+        <img loading="lazy" src="images/calendar/01.webp" width="1786" height="998" alt="First light over the hills, seen from Adam’s Peak">
+        <div>
+          <h2>See Sri Lanka in motion</h2>
+          <p>Drone films, travel journeys and Shorts from around the island, on our YouTube channel.</p>
+          <a class="btn" id="film-channel-link" href="https://www.youtube.com/@CeylonInFrameLK" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
         </div>
       </div>
     </section>
-    <section class="film-section" id="films">
-      <div class="container">
-        <div class="section-head"><div><div class="eyebrow">Motion picture journal</div><h2>Sri Lanka, <em>in motion</em></h2></div><p>A home for your drone footage, cinematic travel films, nature shorts and YouTube releases.</p></div>
-        <div class="film-showcase">
-          <div class="film-hero"><img loading="lazy" src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1250&q=82" alt="A cinematic landscape of the Sri Lankan highlands"><div class="film-detail"><div class="small-label">Cinematic collection</div><h3>The island in every frame.</h3><p>Quiet mornings, unforgettable journeys and new perspectives on familiar places.</p></div></div>
-          <div class="film-sidebar"><div class="film-icon" aria-hidden="true">▶</div><h3>See Sri Lanka in motion.</h3><p>Watch Ceylon in Frame’s cinematic journeys, drone films and travel Shorts on our official YouTube channel.</p><a href="https://www.youtube.com/@CeylonInFrameLK" target="_blank" rel="noopener noreferrer" class="link-arrow" id="film-channel-link" aria-label="Watch Ceylon in Frame on YouTube">Watch on YouTube <span>↗</span></a></div>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About Ceylon in Frame</h2>
+        <div>
+          <p>Ceylon in Frame is an independent visual storytelling project dedicated to sharing the beauty of Sri Lanka with the world.</p>
+          <p>Through photography, aerial perspectives and cinematic films, we hope to encourage curiosity, respect for nature and appreciation for the island’s extraordinary heritage.</p>
         </div>
       </div>
     </section>
-    <section class="calendar-section" id="calendar">
-      <div class="container calendar-grid">
-        <div class="calendar-copy"><div class="eyebrow">A year of beautiful moments</div><h2>Discover Sri Lanka, <em>all year long.</em></h2><p>12 months. Countless reasons to fall in love with this island. The Ceylon in Frame 2027 photo calendar brings a little piece of Sri Lanka into every day — a celebration of its landscape, spirit and color.</p><a class="btn btn-dark" href="#calendar" id="calendar-button">Download 2027 calendar <svg><use href="#i-arrow"/></svg></a><div class="calendar-small">✦ &nbsp; The original Ceylon in Frame 2027 calendar · Sri Lankan holidays included.</div></div>
-        <div class="calendar-art" aria-label="Ceylon in Frame 2027 calendar promotional artwork"><img src="images/calendar-2027-cover.webp" alt="Ceylon in Frame 2027 — A Year of Quiet Wonder calendar cover" loading="lazy" style="height:100%;width:100%;object-fit:cover"></div><a class="calendar-preview-link" href="images/calendar-2027-preview.webp" target="_blank" rel="noopener">Preview all 12 months ↗</a>
-      </div>
-    </section>
-    <section class="about" id="about">
-      <div class="container about-inner"><div class="about-photo"><img loading="lazy" src="images/green-waterway.webp" alt="Green river landscape from an aerial Ceylon in Frame photograph"><span>Made with love for Sri Lanka.</span></div><div class="about-copy"><div class="eyebrow">The story behind the frames</div><h2>More than a place.<br><em>A feeling.</em></h2><p>Ceylon in Frame is an independent visual storytelling project dedicated to sharing the beauty of Sri Lanka with the world.</p><p>Through photography, aerial perspectives and cinematic films, we hope to encourage curiosity, respect for nature and appreciation for the island's extraordinary heritage.</p><div class="quote">"Every frame is an invitation to see a little more, and feel a little closer."</div><span class="small-label">Ceylon in Frame · Sri Lanka</span></div></div>
-    </section>
-    <section class="closing" id="closing"><div class="container"><div class="eyebrow">Stay inspired</div><h2>There's always more <em>to discover.</em></h2><p>Follow the journey as new photo collections, stories and films bring you closer to the island.</p><div id="closing-links"><a href="#gallery" class="btn">Explore more frames <svg><use href="#i-arrow"/></svg></a></div><nav class="closing-socials" id="closing-socials" aria-label="Follow Ceylon in Frame social channels"></nav></div></section>
   </main>
-  <footer><div class="container"><div class="footer-top"><div><a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">C</span><span class="brand-text">CEYLON<span style="font-weight:400"> IN FRAME</span><small>THE ISLAND, THROUGH OUR LENS</small></span></a><div class="footer-desc">A visual love letter to Sri Lanka. Celebrating its landscapes, heritage and unforgettable moments.</div></div><div><nav class="footer-nav" aria-label="Footer navigation"><a href="#discover">Sri Lanka</a><a href="#explore">Explore</a><a href="#gallery">Photography</a><a href="#stories">Stories</a><a href="#films">Films</a><a href="#calendar">Calendar</a><a href="#about">About</a></nav><div class="footer-social" id="social-links"></div></div></div><div class="footer-bottom"><span>© <span id="year">2027</span> Ceylon in Frame. Made in Sri Lanka with ♡.</span><span>Original photos: Ceylon in Frame · Other preview photos: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>.</span></div></div></footer>
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer"><button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close image">×</button><button class="lightbox-prev" id="lightbox-prev" aria-label="Previous image">‹</button><div class="lightbox-inner"><img id="lightbox-image" alt=""><div class="lightbox-meta"><strong id="lightbox-title"></strong><span id="lightbox-place"></span></div></div><button class="lightbox-next" id="lightbox-next" aria-label="Next image">›</button></div>
-  <dialog class="dialog" id="story-dialog"><div class="dialog-body"><div class="dialog-top"><div class="eyebrow" id="dialog-kicker">Stories from Sri Lanka</div><button class="dialog-close" id="dialog-close" aria-label="Close story">×</button></div><h3 id="dialog-title"></h3><div id="dialog-content"></div><a class="link-arrow" href="#stories" id="dialog-bottom">Back to stories <span>↗</span></a></div></dialog>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer><div class="container"><span>© <span id="year">2027</span> Ceylon in Frame. Made in Sri Lanka.</span><div class="footer-social" id="social-links"></div></div></footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">×</button><button type="button" class="lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button><div class="lightbox-inner"><img id="lightbox-image" alt=""><strong id="lightbox-title"></strong></div><button type="button" class="lightbox-next" id="lightbox-next" aria-label="Next photo">›</button></div>
   <script>
     (()=>{
       'use strict';
-      document.getElementById('year').textContent = new Date().getFullYear();
-      const nav=document.getElementById('site-nav'), menu=document.getElementById('mobile-menu');
-      menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu');});
-      document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
-      const toast=(message)=>{const el=document.getElementById('toast');el.textContent=message;el.classList.add('on');clearTimeout(window.toastTimeout);window.toastTimeout=setTimeout(()=>el.classList.remove('on'),4200)};
-      // Accessible, clickable platform icons. The SVG symbols are defined in this HTML file.
+      const $=id=>document.getElementById(id);
+      $('year').textContent=new Date().getFullYear();
+      const nav=$('site-nav'),menu=$('mobile-menu');
+      const setMenu=open=>{nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu');};
+      menu.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+      nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
+
+      // Calendar
+      const YEAR=2027,WEEKDAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+      const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+      const startMonth=now.getFullYear()===YEAR?now.getMonth():0;
+      const photo=i=>`images/calendar/${String(i+1).padStart(2,'0')}`;
+      const slug=i=>'#'+MONTHS[i].name.toLowerCase();
+      const viewer=$('viewer'),strip=$('strip'),lb=$('lightbox');
+      let current=-1;
+
+      strip.innerHTML=MONTHS.map((m,i)=>`<a href="${slug(i)}" aria-label="${m.name}"><img src="${photo(i)}-thumb.webp" width="240" height="135" alt="">${m.name.slice(0,3)}</a>`).join('');
+
+      let nextFound=false;
+      $('year-holidays').innerHTML=MONTHS.map((m,i)=>`<section><h3>${m.name}</h3><ul>${m.holidays.map(([day,name,poya])=>{
+        const date=new Date(YEAR,i,day),isNext=!nextFound&&date>=today;
+        if(isNext)nextFound=true;
+        return `<li${poya?' class="poya"':''}><a href="${slug(i)}"><b>${day}</b><span class="weekday">${WEEKDAYS[date.getDay()]}</span><span class="name">${name}${isNext?'<span class="next">Next holiday</span>':''}</span></a></li>`;
+      }).join('')}</ul></section>`).join('');
+
+      function daysHTML(i){
+        const holidays=new Map(MONTHS[i].holidays.map(([day,name])=>[day,name]));
+        const offset=new Date(YEAR,i,1).getDay(),count=new Date(YEAR,i+1,0).getDate();
+        let html='';
+        for(let cell=0;cell<42;cell++){ // always six weeks, so the layout keeps its height
+          const day=cell-offset+1;
+          if(cell%7===0)html+='<tr>';
+          if(day<1||day>count)html+='<td></td>';
+          else{
+            const holiday=holidays.get(day),isToday=+new Date(YEAR,i,day)===+today;
+            html+=`<td class="${holiday?'holiday ':''}${isToday?'today':''}"${isToday?' aria-current="date"':''}><span class="day">${day}</span>${holiday?`<span class="sr-only">, ${holiday}</span>`:''}</td>`;
+          }
+          if(cell%7===6)html+='</tr>';
+        }
+        return html;
+      }
+      function render(i){
+        const m=MONTHS[i];
+        document.body.style.setProperty('--panel',m.panel);
+        document.querySelector('meta[name="theme-color"]').content=m.panel;
+        $('month-image').src=photo(i)+'.webp';$('month-image').alt=m.alt;
+        $('month-theme').textContent=m.theme;$('month-caption').textContent=m.caption;
+        $('month-name').textContent=m.name;
+        $('month-days').innerHTML=daysHTML(i);
+        $('month-holidays').innerHTML=m.holidays.map(([day,name])=>`<li><b>${day}</b>${name}</li>`).join('');
+        [...strip.children].forEach((a,n)=>{if(n===i)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
+        const active=strip.children[i];
+        strip.scrollTo({left:active.offsetLeft-(strip.clientWidth-active.clientWidth)/2});
+        for(const n of [(i+1)%12,(i+11)%12])new Image().src=photo(n)+'.webp';
+      }
+      function show(i){
+        if(i===current)return;
+        const first=current<0;current=i;
+        if(first||!document.startViewTransition||matchMedia('(prefers-reduced-motion:reduce)').matches)return render(i);
+        document.startViewTransition(()=>render(i)).ready.catch(()=>{}); // skipped when another month is picked mid-fade
+      }
+      // The URL hash is the state: #march can be shared, and the back button works.
+      function fromHash(){
+        const i=MONTHS.findIndex((m,n)=>slug(n)===location.hash.toLowerCase());
+        if(i>=0)show(i);else if(!location.hash||current<0)show(startMonth);
+      }
+      const stepMonth=dir=>location.replace(slug((current+dir+12)%12));
+      addEventListener('hashchange',fromHash);fromHash();
+      $('month-prev').addEventListener('click',()=>stepMonth(-1));
+      $('month-next').addEventListener('click',()=>stepMonth(1));
+      $('year-holidays').addEventListener('click',e=>{if(e.target.closest('a')){viewer.scrollIntoView();$('month-name').focus({preventScroll:true});}});
+      let touch=null;
+      $('month-image').addEventListener('touchstart',e=>{touch=e.touches.length===1?e.touches[0]:null;},{passive:true});
+      $('month-image').addEventListener('touchend',e=>{
+        if(!touch)return;
+        const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;touch=null;
+        if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))stepMonth(dx<0?1:-1);
+      });
+
+      // Social links
       function socialIcon(key,label){
         const a=document.createElement('a');
-        a.href=SITE_CONFIG[key];
-        a.className='social-icon social-'+key;
-        a.target='_blank';a.rel='noopener noreferrer';
-        a.title=label;
+        a.href=SITE_CONFIG[key];a.className='social-icon';a.target='_blank';a.rel='noopener noreferrer';a.title=label;
         a.setAttribute('aria-label','Ceylon in Frame on '+label+' (opens in a new tab)');
-        const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
-        svg.setAttribute('aria-hidden','true');
-        const use=document.createElementNS('http://www.w3.org/2000/svg','use');
-        use.setAttribute('href','#brand-'+key);
-        svg.appendChild(use);a.appendChild(svg);
+        a.innerHTML=`<svg aria-hidden="true"><use href="#brand-${key}"/></svg>`;
         return a;
       }
-      const social=document.getElementById('social-links');
-      const closingSocials=document.getElementById('closing-socials');
-      const platforms=[['youtube','YouTube'],['facebook','Facebook'],['instagram','Instagram'],['tiktok','TikTok']];
-      for(const [key,label] of platforms){
-        if(SITE_CONFIG[key] && /^https:\/\//.test(SITE_CONFIG[key])){
-          social.appendChild(socialIcon(key,label));
-          closingSocials.appendChild(socialIcon(key,label));
-        }
+      const social=$('social-links');
+      for(const [key,label] of [['youtube','YouTube'],['facebook','Facebook'],['instagram','Instagram'],['tiktok','TikTok']]){
+        if(/^https:\/\//.test(SITE_CONFIG[key]))social.appendChild(socialIcon(key,label));
       }
-      if(SITE_CONFIG.email && SITE_CONFIG.email.includes('@')){
-        const a=document.createElement('a');a.href='mailto:'+SITE_CONFIG.email;a.textContent='Email';social.appendChild(a);
-      }
-      if(!social.children.length){
-        const e=document.createElement('span');e.textContent='Social profiles coming soon.';
-        e.style.cssText='color:#88a394;font-size:12px;';social.appendChild(e);
-      }
-      if(SITE_CONFIG.youtube && /^https:\/\//.test(SITE_CONFIG.youtube)){
-        const closing=document.getElementById('closing-links');closing.innerHTML='';
-        const a=document.createElement('a');a.href=SITE_CONFIG.youtube;a.target='_blank';
-        a.rel='noopener noreferrer';a.className='btn';a.textContent='Watch on YouTube ↗';
-        closing.appendChild(a);
-        const filmLink=document.getElementById('film-channel-link');if(filmLink)filmLink.href=SITE_CONFIG.youtube;
-      }
-      document.getElementById('calendar-button').addEventListener('click',e=>{e.preventDefault();if(SITE_CONFIG.calendarPDF){window.open(SITE_CONFIG.calendarPDF,'_blank','noopener');}else{toast('Calendar PDF is not linked yet. Add its file path in SITE_CONFIG.')}});
-      
-      const gallery=Array.from(document.querySelectorAll('.gallery-card'));let visible=gallery.slice(),active=0;const lb=document.getElementById('lightbox');const lbImage=document.getElementById('lightbox-image');const lbTitle=document.getElementById('lightbox-title');const lbPlace=document.getElementById('lightbox-place');let restoreFocus=null;
-      document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{const f=btn.dataset.filter;document.querySelectorAll('.filter').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));gallery.forEach(card=>{card.hidden=f!=='all'&&card.dataset.category!==f;});visible=gallery.filter(c=>!c.hidden);}));
-      function renderLightbox(){if(!visible.length)return;const item=visible[active];lbImage.src=item.dataset.image;lbImage.alt=item.querySelector('img').alt;lbTitle.textContent=item.dataset.title;lbPlace.textContent=item.dataset.place;}
-      gallery.forEach(card=>card.addEventListener('click',()=>{restoreFocus=card;active=visible.indexOf(card);renderLightbox();lb.classList.add('is-open');document.body.classList.add('modal-open');document.getElementById('lightbox-close').focus();}));
-      const closeLb=()=>{lb.classList.remove('is-open');document.body.classList.remove('modal-open');lbImage.removeAttribute('src');if(restoreFocus)restoreFocus.focus();};
-      const step=(dir)=>{active=(active+dir+visible.length)%visible.length;renderLightbox();};
-      document.getElementById('lightbox-close').addEventListener('click',closeLb);document.getElementById('lightbox-prev').addEventListener('click',()=>step(-1));document.getElementById('lightbox-next').addEventListener('click',()=>step(1));
+      if(SITE_CONFIG.email.includes('@')){const a=document.createElement('a');a.href='mailto:'+SITE_CONFIG.email;a.textContent='Email';social.appendChild(a);}
+      if(/^https:\/\//.test(SITE_CONFIG.youtube))$('film-channel-link').href=SITE_CONFIG.youtube;
+
+      // Gallery lightbox
+      const gallery=[...document.querySelectorAll('.gallery-card')];let active=0;
+      function renderLightbox(){const img=gallery[active].querySelector('img');$('lightbox-image').src=img.src;$('lightbox-image').alt=img.alt;$('lightbox-title').textContent=gallery[active].textContent;}
+      const closeLb=()=>{lb.classList.remove('is-open');document.body.classList.remove('modal-open');gallery[active].focus();};
+      const stepPhoto=dir=>{active=(active+dir+gallery.length)%gallery.length;renderLightbox();};
+      gallery.forEach((card,i)=>card.addEventListener('click',()=>{active=i;renderLightbox();lb.classList.add('is-open');document.body.classList.add('modal-open');$('lightbox-close').focus();}));
+      $('lightbox-close').addEventListener('click',closeLb);$('lightbox-prev').addEventListener('click',()=>stepPhoto(-1));$('lightbox-next').addEventListener('click',()=>stepPhoto(1));
       lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
-      document.addEventListener('keydown',e=>{if(!lb.classList.contains('is-open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);});
-      const stories=[
-        {kicker:'Highlands · Sri Lanka',title:'In the hills, time moves differently',paragraphs:["Ella feels like a gentle change of pace. Green hills rise into drifting clouds, and winding paths reveal viewpoints that make every early morning worthwhile.","The Nine Arch Bridge is one of the area's most recognizable landmarks. Its arches frame a valley of deep green, and passing trains bring a wonderful rhythm to the landscape.","Beyond the familiar photograph is a reminder to travel slowly: notice the patterns of the tea gardens, the changing light, and the quiet life of the hill country."]},
-        {kicker:'Heritage · Sri Lanka',title:'Where centuries live side by side',paragraphs:["Sri Lanka's ancient cities offer more than impressive monuments. They are places where art, faith and daily life have met for generations.","From the great stupas of Anuradhapura to the remarkable rock fortress of Sigiriya, these landscapes hold centuries of human history in plain sight.","A visit is an opportunity to appreciate their beauty respectfully and to protect the stories and sacred traditions they carry into the future."]},
-        {kicker:'Coastline · Sri Lanka',title:'The softer side of the southern coast',paragraphs:["Sri Lanka's southern coastline is a changing palette of blue and gold. Waves meet palm-fringed beaches, fishing boats return to shore, and sunset paints a new picture each evening.","Places such as Mirissa invite visitors to enjoy the sea at an unhurried pace, while coastal towns offer a glimpse of the communities that call this shoreline home.","The most memorable moments are often simple: an early walk, sea air, and the gentle movement of the tide."]}
-      ];
-      const dialog=document.getElementById('story-dialog');document.querySelectorAll('[data-story]').forEach(b=>b.addEventListener('click',()=>{const story=stories[Number(b.dataset.story)];document.getElementById('dialog-kicker').textContent=story.kicker;document.getElementById('dialog-title').textContent=story.title;const area=document.getElementById('dialog-content');area.replaceChildren();story.paragraphs.forEach(t=>{const p=document.createElement('p');p.textContent=t;area.appendChild(p)});dialog.showModal();}));
-      document.getElementById('dialog-close').addEventListener('click',()=>dialog.close());document.getElementById('dialog-bottom').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+
+      document.addEventListener('keydown',e=>{
+        if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return; // leave browser shortcuts such as Alt+Left alone
+        const open=lb.classList.contains('is-open');
+        if(open&&e.key==='Escape')closeLb();
+        const dir={ArrowLeft:-1,ArrowRight:1}[e.key];
+        if(dir)(open?stepPhoto:stepMonth)(dir);
+      });
     })();
   </script>
 </body>
